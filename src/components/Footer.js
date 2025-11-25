@@ -26,7 +26,7 @@ function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <AiFillGithub />
+                <AiFillGithub size={30} />
               </a>
             </li>
 
@@ -37,7 +37,7 @@ function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <FaLinkedinIn />
+                <FaLinkedinIn size={30} />
               </a>
             </li>
           </ul>

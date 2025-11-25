@@ -7,6 +7,7 @@ import quiz from "../../Assets/Projects/quiz.png";
 import visual from "../../Assets/Projects/visual.png";
 import list from "../../Assets/Projects/list.png";
 import password from "../../Assets/Projects/password.png";
+import srm from "../../Assets/Projects/srm-logo.png";
 
 function Projects() {
   return (
@@ -20,6 +21,16 @@ function Projects() {
           Here are a few projects I've worked on recently.
         </p>
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={srm}
+              isBlog={false}
+              title="Smart Resume Modifier"
+              description="A web application that helps users enhance and optimize their resumes with a clean interface, smart formatting, and instant preview, making it easier to create professional-quality documents."
+              demoLink="https://smart-resume-builder-teal.vercel.app/"
+            />
+          </Col>
+
           <Col md={4} className="project-card">
             <ProjectCard
               imgPath={visual}

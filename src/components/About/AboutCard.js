@@ -20,7 +20,7 @@ function AboutCard() {
           </p>
           <ul>
             <li className="about-activity">
-              <ImPointRight /> Playing Games
+              <ImPointRight /> Podcast listener
             </li>
             <li className="about-activity">
               <ImPointRight /> Reading
@@ -31,7 +31,7 @@ function AboutCard() {
           </ul>
 
           <p style={{ color: "rgb(155 126 172)" }}>
-            It's not just about building things... it's about building something that truly makes a difference."{" "}
+            It's not just about building things... it's about building something that truly makes a difference.{" "}
           </p>
           <footer className="blockquote-footer">Sai Krishna</footer>
         </blockquote>
