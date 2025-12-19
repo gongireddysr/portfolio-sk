@@ -11,9 +11,9 @@ function AboutCard() {
             Hi Everyone, I am <span className="purple">Sai Krishna </span>
             from <span className="purple"> Hyderabad, India.</span>
             <br />
-            I am currently a Student at Indiana Weselyean University.
+            I have graduated from Indiana Weselyean University.
             <br />
-            I am doing my Master's (MS) in Information Technology.
+            I have done my Master's (MS) in IT Manaement.
             <br />
             <br />
             Apart from coding, some other activities that I love to do!
