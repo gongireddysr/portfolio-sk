@@ -8,6 +8,7 @@ import visual from "../../Assets/Projects/visual.png";
 import list from "../../Assets/Projects/list.png";
 import password from "../../Assets/Projects/password.png";
 import srm from "../../Assets/Projects/srm-logo.png";
+import eon from "../../Assets/Projects/eon.png";
 
 function Projects() {
   return (
@@ -21,6 +22,16 @@ function Projects() {
           Here are a few projects I've worked on recently.
         </p>
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={eon}
+              isBlog={false}
+              title="EON AI Chatbot"
+              description="A document-intelligent AI chatbot that ingests and chunks files, generates vector embeddings, and uses retrieval-augmented generation to deliver accurate, context-aware answers in clear, human-friendly language. Built with scalable cloud architecture and efficient retrieval pipelines to handle large documents while minimizing reprocessing and cost.."
+              demoLink="https://eon-ai-chatbot.vercel.app"
+            />
+          </Col>
+
           <Col md={4} className="project-card">
             <ProjectCard
               imgPath={srm}
